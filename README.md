@@ -2,6 +2,8 @@
 
 Master's thesis, National Chengchi University (NCCU), Taiwan, 2025.
 
+![Thesis defense title slide](figures/01-title.jpg)
+
 **Title (EN):** The Study of the Relationship Between Trump's Social Media Posts and Bitcoin Returns During the 2024 U.S. Presidential Election with A Large Language Model Analysis
 **Title (ZH):** 基於大型語言模型分析2024年美國總統大選期間川普社群媒體發文與比特幣關係研究
 
@@ -18,6 +20,38 @@ Master's thesis, National Chengchi University (NCCU), Taiwan, 2025.
 - Full text and metadata (NCCU Thesis System): <https://thesis.lib.nccu.edu.tw/detail/ea105ef0b7e1d63fbdfebb63f4950617/?seq=1&goto=1>
 - NCCU Academic Hub record: <https://nccur.lib.nccu.edu.tw/handle/140.119/158548>
 - Defense slides (39 pages): [`slides/Thesis-Defense-Slides.pdf`](slides/Thesis-Defense-Slides.pdf)
+
+## Highlights
+
+**Bitcoin reacts to Trump's crypto-related narrative.** Bitcoin price across the 2024 campaign, annotated with key moments in Trump's cryptocurrency messaging.
+
+![Bitcoin price timeline and Trump's crypto narrative](figures/02-bitcoin-timeline-trump-posts.jpg)
+
+**What Trump talks about.** Most frequent words across the 4,131 Truth Social posts: election, country, people, border, "Kamala Harris", "Joe Biden", MAGA.
+
+![Word cloud of Trump's Truth Social posts](figures/03-wordcloud-trump-posts.jpg)
+
+**End-to-end pipeline.** Raw posts are pre-processed, then scored in parallel by a traditional model (VADER) and an LLM (GPT-4o) as positive / neutral / negative, aggregated to 170 daily observations, and linked to daily Bitcoin returns.
+
+![End-to-end analysis pipeline](figures/04-analysis-pipeline.jpg)
+
+**Posting behavior.** Descriptive statistics of post content, format, engagement and peak posting times.
+
+![Descriptive statistics of Trump's posts](figures/05-descriptive-statistics-content.jpg)
+
+**GPT-4o vs. VADER.** Daily sentiment series and class distributions from the traditional and the LLM-based classifier. GPT-4o had the highest classification accuracy and was used for the regressions.
+
+![Sentiment classification: VADER vs GPT-4o](figures/06-sentiment-gpt4o-vs-vader.jpg)
+
+**Baseline regression.** OLS with Newey-West robust standard errors of daily Bitcoin returns on GPT-4o sentiment, with macroeconomic, Bitcoin-internal and favorability controls.
+
+![Baseline regression results](figures/07-baseline-regression.jpg)
+
+**Conclusions.** Positive and average sentiment, especially when crypto is mentioned, is significantly associated with higher Bitcoin returns; GPT-4o outperforms traditional models on political rhetoric.
+
+![Conclusions and implications](figures/08-conclusions.jpg)
+
+*Figures are taken from the thesis defense slides ([PDF](slides/Thesis-Defense-Slides.pdf)).*
 
 ## Abstract
 
